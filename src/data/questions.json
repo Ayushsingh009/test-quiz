@@ -1,0 +1,153 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Paris", "London", "Berlin", "Madrid"],
+    "correctAnswer": "Paris"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Jupiter", "Venus"],
+    "correctAnswer": "Mars"
+  },
+  {
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Shakespeare", "Hemingway", "Tolstoy", "Dickens"],
+    "correctAnswer": "Shakespeare"
+  },
+  {
+    "question": "What is 2 + 2?",
+    "options": ["3", "4", "5", "6"],
+    "correctAnswer": "4"
+  },
+  {
+    "question": "Which gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "correctAnswer": "Carbon Dioxide"
+  },
+  {
+    "question": "Which ocean is the largest?",
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "correctAnswer": "Pacific"
+  },
+  {
+    "question": "What is the boiling point of water in Celsius?",
+    "options": ["90", "100", "120", "80"],
+    "correctAnswer": "100"
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Van Gogh", "Picasso", "Da Vinci", "Rembrandt"],
+    "correctAnswer": "Da Vinci"
+  },
+  {
+    "question": "What is the fastest land animal?",
+    "options": ["Cheetah", "Lion", "Tiger", "Leopard"],
+    "correctAnswer": "Cheetah"
+  },
+  {
+    "question": "Which element has the chemical symbol 'O'?",
+    "options": ["Oxygen", "Gold", "Osmium", "Iron"],
+    "correctAnswer": "Oxygen"
+  },
+  {
+    "question": "Which of the following statements best describes the relationship between electricity and magnetism, considering the effects of a changing magnetic field on a conductor?",
+    "options": [
+      "A changing magnetic field in a conductor induces an electric current according to Faraday's law of electromagnetic induction.",
+      "Electricity and magnetism are completely independent phenomena with no interaction.",
+      "Magnetism can exist without electricity, but electricity always produces a magnetic field.",
+      "Conductors block magnetic fields and prevent any electrical effects."
+    ],
+    "correctAnswer": "A changing magnetic field in a conductor induces an electric current according to Faraday's law of electromagnetic induction."
+  },
+  {
+    "question": "In web development, which feature of React makes it efficient to update only parts of the UI that have changed?",
+    "options": [
+      "The Virtual DOM, which allows React to compare changes and update only necessary elements.",
+      "React directly modifies the real DOM every time a change occurs.",
+      "React uses inline CSS to update UI elements.",
+      "React requires a full page reload for every state change."
+    ],
+    "correctAnswer": "The Virtual DOM, which allows React to compare changes and update only necessary elements."
+  },
+  {
+    "question": "When storing data in localStorage in the browser, what is the main limitation developers need to consider?",
+    "options": [
+      "It only stores strings, so objects must be serialized using JSON.stringify.",
+      "It automatically encrypts data for security.",
+      "It is only available during a single session and clears when the browser closes.",
+      "It cannot store more than 1 character of data."
+    ],
+    "correctAnswer": "It only stores strings, so objects must be serialized using JSON.stringify."
+  },
+  {
+    "question": "Which of the following best explains the concept of closures in JavaScript?",
+    "options": [
+      "Closures allow a function to access variables from an outer function even after the outer function has finished executing.",
+      "Closures automatically delete all variables after a function runs.",
+      "Closures are functions that cannot accept any parameters.",
+      "Closures are used only in React for state management."
+    ],
+    "correctAnswer": "Closures allow a function to access variables from an outer function even after the outer function has finished executing."
+  },
+  {
+    "question": "In CSS Flexbox, what does `justify-content: space-between;` do?",
+    "options": [
+      "Distributes space evenly between items, placing the first item at the start and the last at the end.",
+      "Centers all items horizontally with equal spacing around them.",
+      "Stacks all items vertically.",
+      "Removes spacing between flex items completely."
+    ],
+    "correctAnswer": "Distributes space evenly between items, placing the first item at the start and the last at the end."
+  },
+  {
+    "question": "Which HTTP method is generally used to update an existing resource on the server?",
+    "options": [
+      "PUT",
+      "GET",
+      "POST",
+      "DELETE"
+    ],
+    "correctAnswer": "PUT"
+  },
+  {
+    "question": "In React, what is the purpose of the `useEffect` hook?",
+    "options": [
+      "To run side-effects such as fetching data or subscribing to events after the component renders.",
+      "To directly modify the DOM without React's help.",
+      "To replace the component’s state entirely.",
+      "To create global variables outside the component."
+    ],
+    "correctAnswer": "To run side-effects such as fetching data or subscribing to events after the component renders."
+  },
+  {
+    "question": "Which algorithmic technique divides a problem into smaller subproblems, solves them independently, and combines their results?",
+    "options": [
+      "Divide and Conquer",
+      "Greedy",
+      "Dynamic Programming",
+      "Backtracking"
+    ],
+    "correctAnswer": "Divide and Conquer"
+  },
+  {
+    "question": "In databases, what is a foreign key used for?",
+    "options": [
+      "To establish a link between two tables by referencing the primary key of another table.",
+      "To uniquely identify rows within the same table.",
+      "To store large binary files like images.",
+      "To encrypt sensitive data in a table."
+    ],
+    "correctAnswer": "To establish a link between two tables by referencing the primary key of another table."
+  },
+  {
+    "question": "Which of the following best describes RESTful APIs?",
+    "options": [
+      "APIs that follow REST principles, are stateless, and use standard HTTP methods for CRUD operations.",
+      "APIs that require session storage and custom protocols.",
+      "APIs that only work with SOAP services.",
+      "APIs that automatically generate HTML pages."
+    ],
+    "correctAnswer": "APIs that follow REST principles, are stateless, and use standard HTTP methods for CRUD operations."
+  }
+]
+
